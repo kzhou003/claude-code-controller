@@ -1,0 +1,20 @@
+﻿项目,数量,类型,说明
+base,1,PETG 打印件,base.stl
+display_stand,1,PETG 打印件,display_stand.stl
+encoder_stand,1,PETG 打印件,encoder_stand.stl
+keyboard_tray,1,PETG 打印件,keyboard_tray.stl
+receiver_tray,1,PETG 打印件,receiver_tray.stl
+ref_knob,1,PETG 打印件,ref_knob.stl
+tx_clip,1,PETG 打印件,tx_clip.stl
+HANLINYUE Free3,1,外购,指定 ASIN，三个键帽属于成品
+Waveshare ESP32-C6-Touch-AMOLED-2.16,1,外购,版本与支架核对
+DJI Mic Mini TX,1,外购,含原装背夹
+DJI Mic Mini RX,1,外购,USB 数据线连接主机
+Bourns PEC11R-4220F-S0024,1,外购,配 M7×0.75 薄螺母与垫圈各1
+Adafruit 4991,1,外购,不含编码器的 I²C 转接板；绝缘粘脚安装在底板左后空白区，待实物核对
+M3×8 平端顶丝 + M3 六角螺母,1,外购,旋钮帽锁紧套件
+0.8 mm 屏架软垫,6,外购,安装后厚度；两处下托、四处背台
+M3×8 低头螺钉,6,外购,固定有导孔的三个托座；头径≤6.3、高≤2.55 mm
+屏架与编码器紧固件,1,外购,套，按 README 各模块说明及实际叠厚选长度
+自粘防滑脚,4,外购,底板四角；不在装配体中
+数据线与模块线束,1,外购,套；按模块接口选配，不在装配体中

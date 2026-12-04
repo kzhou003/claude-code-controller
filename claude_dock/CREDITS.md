@@ -1,0 +1,1 @@
+全部 CAD 几何为本原型建立；没有转发原厂 CAD。Free3 商品 ASIN B0GVN7XP9G：https://www.amazon.com/dp/B0GVN7XP9G ；DJI Mic Mini：https://www.dji.com/mic-mini/specs 。微雪及编码器资料来源见 README 专节。原厂名称仅用于标识配合件。
