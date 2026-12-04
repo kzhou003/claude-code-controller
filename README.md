@@ -4,6 +4,8 @@
 
 > 暂用渲染图：打印结构件 + 简化的设备外形，屏幕界面仅为示意，未画线缆和紧固件。实物照片待补。
 
+CAD created by [HappyCAD](https://app.happycad.ai).
+
 A 3D-printable desktop dock that holds a three-key Bluetooth keypad, a rotary encoder, a Waveshare ESP32-C6 2.16" AMOLED touch display and a DJI Mic Mini receiver/transmitter, as a physical controller for Claude Code. Parametric CadQuery source, STEP/STL exports, a fit-test kit, and a Chinese explainer of the CAD files.
 
 一套给 Claude Code 用的桌面硬件控制器安装座（试装原型 A01）：三键蓝牙键盘、旋钮、Waveshare 2.16 寸触屏和 DJI Mic Mini 的可拆卸底座。包含参数化 CadQuery 源码、STEP/STL 导出、配合试片，以及 CAD 文件讲解。
