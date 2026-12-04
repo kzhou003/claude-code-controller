@@ -3,7 +3,7 @@
 <p align="center">
   <img src="layout.png" alt="Claude desk controller, assembly A01 render (temporary preview)">
   <br>
-  <sub>CAD design assisted by <a href="https://app.happycad.ai">HappyCAD</a></sub>
+  CAD design assisted by <a href="https://app.happycad.ai">HappyCAD</a>
 </p>
 
 > 暂用渲染图：打印结构件 + 简化的设备外形，屏幕界面仅为示意，未画线缆和紧固件。实物照片待补。
